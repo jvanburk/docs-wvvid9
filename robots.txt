@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://handbook-6lo3a0.shadowdiary.com/sitemap.xml
